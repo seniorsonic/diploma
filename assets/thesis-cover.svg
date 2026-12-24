@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">RepOn — дипломный проект Николая Ченцова, МГТУ им. Н.Э. Баумана, 2026</title>
+  <desc id="desc">Обложка репозитория: веб-сервис для составления индивидуального расписания частных преподавателей. Автор — Ченцов Николай Александрович, группа ИУ6-82Б. Стек: Python, FastAPI, PostgreSQL, React, TypeScript, Docker.</desc>
+
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C1A2B"/>
+      <stop offset="0.56" stop-color="#13273F"/>
+      <stop offset="1" stop-color="#1B3049"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="86%" cy="38%" r="52%">
+      <stop offset="0" stop-color="#49627C" stop-opacity="0.42"/>
+      <stop offset="0.58" stop-color="#243C56" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#13273F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9D3A3"/>
+      <stop offset="0.48" stop-color="#C5A15C"/>
+      <stop offset="1" stop-color="#A47B3F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="480" rx="18" fill="url(#navy)"/>
+  <rect width="1200" height="480" rx="18" fill="url(#glow)"/>
+  <rect x="27" y="25" width="1146" height="430" rx="10" fill="none" stroke="url(#foil)" stroke-width="1.7" opacity="0.9"/>
+  <rect x="37" y="35" width="1126" height="410" rx="6" fill="none" stroke="#DEC287" stroke-width="0.8" opacity="0.42"/>
+  <path d="M27 54 V25 H56" fill="none" stroke="#E4C680" stroke-width="3"/>
+  <path d="M1173 54 V25 H1144" fill="none" stroke="#E4C680" stroke-width="3"/>
+
+  <!-- running head -->
+  <text x="86" y="80" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="2.8" fill="#D9BF88">МГТУ ИМ. Н.Э. БАУМАНА · ИУ6</text>
+  <text x="1114" y="80" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.8" fill="#D9BF88">ДИПЛОМНЫЙ ПРОЕКТ · 2026</text>
+  <line x1="86" y1="101" x2="1114" y2="101" stroke="#D9BF88" stroke-width="1" opacity="0.36"/>
+
+  <!-- title -->
+  <text x="84" y="174" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#FBF6E9">Веб-сервис для составления</text>
+  <text x="84" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#E7C983">индивидуального расписания</text>
+  <text x="84" y="296" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#FBF6E9">частных преподавателей</text>
+  <rect x="86" y="320" width="86" height="3" rx="1.5" fill="#B99659"/>
+
+  <!-- author's line -->
+  <text x="86" y="357" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="bold" fill="#F1E7D1">Ченцов Николай Александрович</text>
+  <text x="86" y="386" font-family="'Segoe UI', Arial, sans-serif" font-size="16" letter-spacing="0.4" fill="#B8C4D2">Группа ИУ6-82Б · 09.03.01 «Информатика и вычислительная техника»</text>
+
+  <!-- stack line -->
+  <line x1="86" y1="409" x2="1114" y2="409" stroke="#D9BF88" stroke-width="1" opacity="0.3"/>
+  <text x="86" y="434" font-family="'Segoe UI', Arial, sans-serif" font-size="12.8" font-weight="600" letter-spacing="1.55" fill="#D9BF88">PYTHON · FASTAPI · SQLALCHEMY · POSTGRESQL · REACT · TYPESCRIPT · DOCKER</text>
+  <text x="1114" y="434" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#E7C983">RepOn</text>
+
+  <!-- decorative project mark -->
+  <g transform="translate(1003 231)" aria-hidden="true">
+    <circle r="88" fill="#0D1C2D" fill-opacity="0.55" stroke="url(#foil)" stroke-width="1.8"/>
+    <circle r="79" fill="none" stroke="#DEC287" stroke-width="0.9" opacity="0.68"/>
+    <circle r="70" fill="none" stroke="#D9BF88" stroke-width="1.1" stroke-dasharray="1.4 6.1" opacity="0.55"/>
+    <text x="0" y="-29" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.1" fill="#D7B978">RepOn</text>
+    <text x="0" y="11" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="39" font-weight="bold" fill="#F1D798">R</text>
+    <path d="M-25 25 H25" fill="none" stroke="#C9A568" stroke-width="1"/>
+    <text x="0" y="44" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.8" font-weight="600" letter-spacing="2.6" fill="#E2D4B5">2026</text>
+  </g>
+</svg>
